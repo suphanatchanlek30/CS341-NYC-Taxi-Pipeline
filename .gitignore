@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+data/raw/*
+data/quarantine/*
+!data/raw/.gitkeep
+!data/quarantine/.gitkeep
+warehouse/trusted/
+warehouse/curated/
+.pytest_cache/
+.DS_Store

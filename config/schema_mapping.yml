@@ -1,0 +1,37 @@
+# แมปคอลัมน์ต้นฉบับ -> schema กลาง (ตรวจจากไฟล์จริง ม.ค. 2024)
+# null = ต้นฉบับไม่มีฟิลด์นี้ -> เก็บเป็น NULL (ไม่เดา)
+central_schema: [taxi_type, batch_id, pickup_ts, dropoff_ts, pu_location_id, do_location_id,
+                 passenger_count, trip_distance, fare_amount, source_file, ingested_at]
+types:
+  yellow:
+    pickup_ts: tpep_pickup_datetime
+    dropoff_ts: tpep_dropoff_datetime
+    pu_location_id: PULocationID
+    do_location_id: DOLocationID
+    passenger_count: passenger_count
+    trip_distance: trip_distance
+    fare_amount: fare_amount
+  green:
+    pickup_ts: lpep_pickup_datetime
+    dropoff_ts: lpep_dropoff_datetime
+    pu_location_id: PULocationID
+    do_location_id: DOLocationID
+    passenger_count: passenger_count
+    trip_distance: trip_distance
+    fare_amount: fare_amount
+  fhv:
+    pickup_ts: pickup_datetime
+    dropoff_ts: dropOff_datetime      # ตัว O พิมพ์ใหญ่
+    pu_location_id: PUlocationID      # ตัว l พิมพ์เล็ก, BIGINT
+    do_location_id: DOlocationID
+    passenger_count: null
+    trip_distance: null
+    fare_amount: null
+  fhvhv:
+    pickup_ts: pickup_datetime
+    dropoff_ts: dropoff_datetime
+    pu_location_id: PULocationID
+    do_location_id: DOLocationID
+    passenger_count: null
+    trip_distance: trip_miles
+    fare_amount: base_passenger_fare  # ใกล้เคียง fare_amount ไม่เท่ากันเป๊ะ ต้องระบุเป็นข้อจำกัด

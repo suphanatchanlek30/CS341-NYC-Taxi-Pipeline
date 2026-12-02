@@ -1,0 +1,9 @@
+[2026-12-02T20:30:09] check      OK         state=NEW taxi_type=yellow batch_id=2024-08
+[2026-12-02T20:30:09] ingest     OK         action=skipped_exists bytes=7 taxi_type=yellow batch_id=2024-08
+[2026-12-02T20:30:09] validate   FAIL       checks={'file_exists': True, 'readable_parquet': False} error=Invalid Input Error: File '<repo>/data/raw/yellow_tripdata_2024-08.parquet' too small to be a Parquet file
+
+LINE 1: DESCRIBE SELECT *  taxi_type=yellow batch_id=2024-08
+
+SUMMARY 20261202T203009-135d
+  yellow 2024-08 FAILED_VALIDATION
+report: 24/24 batches -> outputs/answer.md (winner=fhvhv)

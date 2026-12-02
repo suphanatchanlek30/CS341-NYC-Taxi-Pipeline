@@ -1,0 +1,5 @@
+taxi_type,passengers,total_distance,total_trip_hours
+fhv,,,4323738.0
+fhvhv,,605988041.0,39948701.0
+green,426919,5843799.0,106782.0
+yellow,24466522,95657154.0,5721477.0

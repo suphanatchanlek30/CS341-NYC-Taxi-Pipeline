@@ -1,0 +1,51 @@
+[2026-12-02T20:30:04] check      SKIPPED    reason=ALREADY_PROCESSED taxi_type=yellow batch_id=2024-01
+[2026-12-02T20:30:04] check      SKIPPED    reason=ALREADY_PROCESSED taxi_type=yellow batch_id=2024-02
+[2026-12-02T20:30:04] check      SKIPPED    reason=ALREADY_PROCESSED taxi_type=yellow batch_id=2024-03
+[2026-12-02T20:30:04] check      SKIPPED    reason=ALREADY_PROCESSED taxi_type=yellow batch_id=2024-04
+[2026-12-02T20:30:04] check      SKIPPED    reason=ALREADY_PROCESSED taxi_type=yellow batch_id=2024-05
+[2026-12-02T20:30:04] check      SKIPPED    reason=ALREADY_PROCESSED taxi_type=yellow batch_id=2024-06
+[2026-12-02T20:30:04] check      SKIPPED    reason=ALREADY_PROCESSED taxi_type=green batch_id=2024-01
+[2026-12-02T20:30:04] check      SKIPPED    reason=ALREADY_PROCESSED taxi_type=green batch_id=2024-02
+[2026-12-02T20:30:04] check      SKIPPED    reason=ALREADY_PROCESSED taxi_type=green batch_id=2024-03
+[2026-12-02T20:30:04] check      SKIPPED    reason=ALREADY_PROCESSED taxi_type=green batch_id=2024-04
+[2026-12-02T20:30:04] check      SKIPPED    reason=ALREADY_PROCESSED taxi_type=green batch_id=2024-05
+[2026-12-02T20:30:04] check      SKIPPED    reason=ALREADY_PROCESSED taxi_type=green batch_id=2024-06
+[2026-12-02T20:30:04] check      SKIPPED    reason=ALREADY_PROCESSED taxi_type=fhv batch_id=2024-01
+[2026-12-02T20:30:04] check      SKIPPED    reason=ALREADY_PROCESSED taxi_type=fhv batch_id=2024-02
+[2026-12-02T20:30:04] check      SKIPPED    reason=ALREADY_PROCESSED taxi_type=fhv batch_id=2024-03
+[2026-12-02T20:30:04] check      SKIPPED    reason=ALREADY_PROCESSED taxi_type=fhv batch_id=2024-04
+[2026-12-02T20:30:04] check      SKIPPED    reason=ALREADY_PROCESSED taxi_type=fhv batch_id=2024-05
+[2026-12-02T20:30:04] check      SKIPPED    reason=ALREADY_PROCESSED taxi_type=fhv batch_id=2024-06
+[2026-12-02T20:30:04] check      SKIPPED    reason=ALREADY_PROCESSED taxi_type=fhvhv batch_id=2024-01
+[2026-12-02T20:30:04] check      SKIPPED    reason=ALREADY_PROCESSED taxi_type=fhvhv batch_id=2024-02
+[2026-12-02T20:30:04] check      SKIPPED    reason=ALREADY_PROCESSED taxi_type=fhvhv batch_id=2024-03
+[2026-12-02T20:30:04] check      SKIPPED    reason=ALREADY_PROCESSED taxi_type=fhvhv batch_id=2024-04
+[2026-12-02T20:30:04] check      SKIPPED    reason=ALREADY_PROCESSED taxi_type=fhvhv batch_id=2024-05
+[2026-12-02T20:30:04] check      SKIPPED    reason=ALREADY_PROCESSED taxi_type=fhvhv batch_id=2024-06
+
+SUMMARY 20261202T203004-d198
+  yellow 2024-01 SKIPPED
+  yellow 2024-02 SKIPPED
+  yellow 2024-03 SKIPPED
+  yellow 2024-04 SKIPPED
+  yellow 2024-05 SKIPPED
+  yellow 2024-06 SKIPPED
+  green 2024-01 SKIPPED
+  green 2024-02 SKIPPED
+  green 2024-03 SKIPPED
+  green 2024-04 SKIPPED
+  green 2024-05 SKIPPED
+  green 2024-06 SKIPPED
+  fhv 2024-01 SKIPPED
+  fhv 2024-02 SKIPPED
+  fhv 2024-03 SKIPPED
+  fhv 2024-04 SKIPPED
+  fhv 2024-05 SKIPPED
+  fhv 2024-06 SKIPPED
+  fhvhv 2024-01 SKIPPED
+  fhvhv 2024-02 SKIPPED
+  fhvhv 2024-03 SKIPPED
+  fhvhv 2024-04 SKIPPED
+  fhvhv 2024-05 SKIPPED
+  fhvhv 2024-06 SKIPPED
+report: 24/24 batches -> outputs/answer.md (winner=fhvhv)

@@ -1,0 +1,6 @@
+duckdb
+pyarrow
+pyyaml
+pytest
+matplotlib
+requests

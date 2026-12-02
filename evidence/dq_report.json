@@ -1,0 +1,463 @@
+{
+  "run_id": null,
+  "complete": true,
+  "batches_ok": 24,
+  "batches_expected": 24,
+  "batches_missing": [],
+  "per_batch": [
+    {
+      "taxi_type": "fhv",
+      "batch_id": "2024-01",
+      "raw": 1290116,
+      "trusted": 1290116,
+      "quarantined": 0,
+      "reasons": {},
+      "soft_flags": {
+        "negative_distance": 0,
+        "zero_distance": 0,
+        "negative_fare": 0,
+        "null_passenger_count": 1290116,
+        "null_trip_distance": 1290116,
+        "null_fare_amount": 1290116
+      },
+      "verify_checks_passed": true
+    },
+    {
+      "taxi_type": "fhv",
+      "batch_id": "2024-02",
+      "raw": 1176093,
+      "trusted": 1176093,
+      "quarantined": 0,
+      "reasons": {},
+      "soft_flags": {
+        "negative_distance": 0,
+        "zero_distance": 0,
+        "negative_fare": 0,
+        "null_passenger_count": 1176093,
+        "null_trip_distance": 1176093,
+        "null_fare_amount": 1176093
+      },
+      "verify_checks_passed": true
+    },
+    {
+      "taxi_type": "fhv",
+      "batch_id": "2024-03",
+      "raw": 1469352,
+      "trusted": 1469352,
+      "quarantined": 0,
+      "reasons": {},
+      "soft_flags": {
+        "negative_distance": 0,
+        "zero_distance": 0,
+        "negative_fare": 0,
+        "null_passenger_count": 1469352,
+        "null_trip_distance": 1469352,
+        "null_fare_amount": 1469352
+      },
+      "verify_checks_passed": true
+    },
+    {
+      "taxi_type": "fhv",
+      "batch_id": "2024-04",
+      "raw": 1444626,
+      "trusted": 1444626,
+      "quarantined": 0,
+      "reasons": {},
+      "soft_flags": {
+        "negative_distance": 0,
+        "zero_distance": 0,
+        "negative_fare": 0,
+        "null_passenger_count": 1444626,
+        "null_trip_distance": 1444626,
+        "null_fare_amount": 1444626
+      },
+      "verify_checks_passed": true
+    },
+    {
+      "taxi_type": "fhv",
+      "batch_id": "2024-05",
+      "raw": 1352502,
+      "trusted": 1352502,
+      "quarantined": 0,
+      "reasons": {},
+      "soft_flags": {
+        "negative_distance": 0,
+        "zero_distance": 0,
+        "negative_fare": 0,
+        "null_passenger_count": 1352502,
+        "null_trip_distance": 1352502,
+        "null_fare_amount": 1352502
+      },
+      "verify_checks_passed": true
+    },
+    {
+      "taxi_type": "fhv",
+      "batch_id": "2024-06",
+      "raw": 1386539,
+      "trusted": 1386539,
+      "quarantined": 0,
+      "reasons": {},
+      "soft_flags": {
+        "negative_distance": 0,
+        "zero_distance": 0,
+        "negative_fare": 0,
+        "null_passenger_count": 1386539,
+        "null_trip_distance": 1386539,
+        "null_fare_amount": 1386539
+      },
+      "verify_checks_passed": true
+    },
+    {
+      "taxi_type": "fhvhv",
+      "batch_id": "2024-01",
+      "raw": 19663930,
+      "trusted": 19663930,
+      "quarantined": 0,
+      "reasons": {},
+      "soft_flags": {
+        "negative_distance": 0,
+        "zero_distance": 3286,
+        "negative_fare": 191,
+        "null_passenger_count": 19663930,
+        "null_trip_distance": 0,
+        "null_fare_amount": 0
+      },
+      "verify_checks_passed": true
+    },
+    {
+      "taxi_type": "fhvhv",
+      "batch_id": "2024-02",
+      "raw": 19359148,
+      "trusted": 19359148,
+      "quarantined": 0,
+      "reasons": {},
+      "soft_flags": {
+        "negative_distance": 0,
+        "zero_distance": 3082,
+        "negative_fare": 8512,
+        "null_passenger_count": 19359148,
+        "null_trip_distance": 0,
+        "null_fare_amount": 0
+      },
+      "verify_checks_passed": true
+    },
+    {
+      "taxi_type": "fhvhv",
+      "batch_id": "2024-03",
+      "raw": 21280788,
+      "trusted": 21280788,
+      "quarantined": 0,
+      "reasons": {},
+      "soft_flags": {
+        "negative_distance": 0,
+        "zero_distance": 2954,
+        "negative_fare": 1080,
+        "null_passenger_count": 21280788,
+        "null_trip_distance": 0,
+        "null_fare_amount": 0
+      },
+      "verify_checks_passed": true
+    },
+    {
+      "taxi_type": "fhvhv",
+      "batch_id": "2024-04",
+      "raw": 19733038,
+      "trusted": 19733038,
+      "quarantined": 0,
+      "reasons": {},
+      "soft_flags": {
+        "negative_distance": 0,
+        "zero_distance": 2508,
+        "negative_fare": 673,
+        "null_passenger_count": 19733038,
+        "null_trip_distance": 0,
+        "null_fare_amount": 0
+      },
+      "verify_checks_passed": true
+    },
+    {
+      "taxi_type": "fhvhv",
+      "batch_id": "2024-05",
+      "raw": 20704538,
+      "trusted": 20704538,
+      "quarantined": 0,
+      "reasons": {},
+      "soft_flags": {
+        "negative_distance": 0,
+        "zero_distance": 2510,
+        "negative_fare": 266,
+        "null_passenger_count": 20704538,
+        "null_trip_distance": 0,
+        "null_fare_amount": 0
+      },
+      "verify_checks_passed": true
+    },
+    {
+      "taxi_type": "fhvhv",
+      "batch_id": "2024-06",
+      "raw": 20123226,
+      "trusted": 20123226,
+      "quarantined": 0,
+      "reasons": {},
+      "soft_flags": {
+        "negative_distance": 0,
+        "zero_distance": 2655,
+        "negative_fare": 199,
+        "null_passenger_count": 20123226,
+        "null_trip_distance": 0,
+        "null_fare_amount": 0
+      },
+      "verify_checks_passed": true
+    },
+    {
+      "taxi_type": "green",
+      "batch_id": "2024-01",
+      "raw": 56551,
+      "trusted": 56549,
+      "quarantined": 2,
+      "reasons": {
+        "pickup_outside_batch_month": 2
+      },
+      "soft_flags": {
+        "negative_distance": 0,
+        "zero_distance": 2870,
+        "negative_fare": 182,
+        "null_passenger_count": 3415,
+        "null_trip_distance": 0,
+        "null_fare_amount": 0
+      },
+      "verify_checks_passed": true
+    },
+    {
+      "taxi_type": "green",
+      "batch_id": "2024-02",
+      "raw": 53577,
+      "trusted": 53571,
+      "quarantined": 6,
+      "reasons": {
+        "pickup_outside_batch_month": 6
+      },
+      "soft_flags": {
+        "negative_distance": 0,
+        "zero_distance": 2845,
+        "negative_fare": 172,
+        "null_passenger_count": 2928,
+        "null_trip_distance": 0,
+        "null_fare_amount": 0
+      },
+      "verify_checks_passed": true
+    },
+    {
+      "taxi_type": "green",
+      "batch_id": "2024-03",
+      "raw": 57457,
+      "trusted": 57447,
+      "quarantined": 10,
+      "reasons": {
+        "pickup_outside_batch_month": 10
+      },
+      "soft_flags": {
+        "negative_distance": 0,
+        "zero_distance": 3017,
+        "negative_fare": 195,
+        "null_passenger_count": 2097,
+        "null_trip_distance": 0,
+        "null_fare_amount": 0
+      },
+      "verify_checks_passed": true
+    },
+    {
+      "taxi_type": "green",
+      "batch_id": "2024-04",
+      "raw": 56471,
+      "trusted": 56467,
+      "quarantined": 4,
+      "reasons": {
+        "pickup_outside_batch_month": 4
+      },
+      "soft_flags": {
+        "negative_distance": 0,
+        "zero_distance": 3196,
+        "negative_fare": 213,
+        "null_passenger_count": 1988,
+        "null_trip_distance": 0,
+        "null_fare_amount": 0
+      },
+      "verify_checks_passed": true
+    },
+    {
+      "taxi_type": "green",
+      "batch_id": "2024-05",
+      "raw": 61003,
+      "trusted": 60994,
+      "quarantined": 9,
+      "reasons": {
+        "pickup_outside_batch_month": 9
+      },
+      "soft_flags": {
+        "negative_distance": 0,
+        "zero_distance": 3105,
+        "negative_fare": 222,
+        "null_passenger_count": 1892,
+        "null_trip_distance": 0,
+        "null_fare_amount": 0
+      },
+      "verify_checks_passed": true
+    },
+    {
+      "taxi_type": "green",
+      "batch_id": "2024-06",
+      "raw": 54748,
+      "trusted": 54735,
+      "quarantined": 13,
+      "reasons": {
+        "pickup_outside_batch_month": 13
+      },
+      "soft_flags": {
+        "negative_distance": 0,
+        "zero_distance": 2728,
+        "negative_fare": 184,
+        "null_passenger_count": 1899,
+        "null_trip_distance": 0,
+        "null_fare_amount": 0
+      },
+      "verify_checks_passed": true
+    },
+    {
+      "taxi_type": "yellow",
+      "batch_id": "2024-01",
+      "raw": 2964624,
+      "trusted": 2964550,
+      "quarantined": 74,
+      "reasons": {
+        "pickup_outside_batch_month": 18,
+        "dropoff_before_pickup": 56
+      },
+      "soft_flags": {
+        "negative_distance": 0,
+        "zero_distance": 60371,
+        "negative_fare": 37447,
+        "null_passenger_count": 140114,
+        "null_trip_distance": 0,
+        "null_fare_amount": 0
+      },
+      "verify_checks_passed": true
+    },
+    {
+      "taxi_type": "yellow",
+      "batch_id": "2024-02",
+      "raw": 3007526,
+      "trusted": 3007504,
+      "quarantined": 22,
+      "reasons": {
+        "pickup_outside_batch_month": 15,
+        "dropoff_before_pickup": 7
+      },
+      "soft_flags": {
+        "negative_distance": 0,
+        "zero_distance": 68224,
+        "negative_fare": 40654,
+        "null_passenger_count": 185610,
+        "null_trip_distance": 0,
+        "null_fare_amount": 0
+      },
+      "verify_checks_passed": true
+    },
+    {
+      "taxi_type": "yellow",
+      "batch_id": "2024-03",
+      "raw": 3582628,
+      "trusted": 3582488,
+      "quarantined": 140,
+      "reasons": {
+        "pickup_outside_batch_month": 23,
+        "dropoff_before_pickup": 117
+      },
+      "soft_flags": {
+        "negative_distance": 0,
+        "zero_distance": 87168,
+        "negative_fare": 58464,
+        "null_passenger_count": 426093,
+        "null_trip_distance": 0,
+        "null_fare_amount": 0
+      },
+      "verify_checks_passed": true
+    },
+    {
+      "taxi_type": "yellow",
+      "batch_id": "2024-04",
+      "raw": 3514289,
+      "trusted": 3514210,
+      "quarantined": 79,
+      "reasons": {
+        "pickup_outside_batch_month": 9,
+        "dropoff_before_pickup": 70
+      },
+      "soft_flags": {
+        "negative_distance": 0,
+        "zero_distance": 45813,
+        "negative_fare": 57568,
+        "null_passenger_count": 408516,
+        "null_trip_distance": 0,
+        "null_fare_amount": 0
+      },
+      "verify_checks_passed": true
+    },
+    {
+      "taxi_type": "yellow",
+      "batch_id": "2024-05",
+      "raw": 3723833,
+      "trusted": 3723758,
+      "quarantined": 75,
+      "reasons": {
+        "dropoff_before_pickup": 42,
+        "pickup_outside_batch_month": 33
+      },
+      "soft_flags": {
+        "negative_distance": 0,
+        "zero_distance": 49790,
+        "negative_fare": 59947,
+        "null_passenger_count": 404629,
+        "null_trip_distance": 0,
+        "null_fare_amount": 0
+      },
+      "verify_checks_passed": true
+    },
+    {
+      "taxi_type": "yellow",
+      "batch_id": "2024-06",
+      "raw": 3539193,
+      "trusted": 3539134,
+      "quarantined": 59,
+      "reasons": {
+        "pickup_outside_batch_month": 51,
+        "dropoff_before_pickup": 8
+      },
+      "soft_flags": {
+        "negative_distance": 0,
+        "zero_distance": 52952,
+        "negative_fare": 61664,
+        "null_passenger_count": 410780,
+        "null_trip_distance": 0,
+        "null_fare_amount": 0
+      },
+      "verify_checks_passed": true
+    }
+  ],
+  "sensitivity": {
+    "raw_ranking": [
+      "fhvhv",
+      "yellow",
+      "fhv",
+      "green"
+    ],
+    "cleaned_ranking": [
+      "fhvhv",
+      "yellow",
+      "fhv",
+      "green"
+    ],
+    "winner_changed": false,
+    "rows_removed_total": 493
+  }
+}

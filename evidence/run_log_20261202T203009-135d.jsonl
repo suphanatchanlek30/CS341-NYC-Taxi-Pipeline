@@ -1,0 +1,3 @@
+{"ts": "2026-12-02T20:30:09", "run_id": "20261202T203009-135d", "task": "check", "status": "OK", "state": "NEW", "taxi_type": "yellow", "batch_id": "2024-08"}
+{"ts": "2026-12-02T20:30:09", "run_id": "20261202T203009-135d", "task": "ingest", "status": "OK", "action": "skipped_exists", "bytes": 7, "taxi_type": "yellow", "batch_id": "2024-08"}
+{"ts": "2026-12-02T20:30:09", "run_id": "20261202T203009-135d", "task": "validate", "status": "FAIL", "checks": {"file_exists": true, "readable_parquet": false}, "error": "Invalid Input Error: File '<repo>/data/raw/yellow_tripdata_2024-08.parquet' too small to be a Parquet file\n\nLINE 1: DESCRIBE SELECT * ", "taxi_type": "yellow", "batch_id": "2024-08"}

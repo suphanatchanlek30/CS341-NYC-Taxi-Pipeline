@@ -1,0 +1,10 @@
+[2026-12-02T20:30:06] check      OK         state=NEW taxi_type=green batch_id=2024-07
+[2026-12-02T20:30:07] ingest     OK         action=downloaded bytes=1250973 taxi_type=green batch_id=2024-07
+[2026-12-02T20:30:07] validate   PASS       checks={'file_exists': True, 'readable_parquet': True, 'expected_columns_present': True, 'row_count_gt_0': True} missing_columns=[] row_count=51837 taxi_type=green batch_id=2024-07
+[2026-12-02T20:30:07] transform  OK         taxi_type=green batch_id=2024-07 raw_rows=51837 trusted_rows=51811 quarantined_rows=26 quarantine_reasons={'pickup_outside_batch_month': 26} soft_flags={'negative_distance': 0, 'zero_distance': 2986, 'negative_fare': 177, 'null_passenger_count': 1609, 'null_trip_distance': 0, 'null_fare_amount': 0} month_start=2024-07-01 00:00:00 month_end=2024-08-01 00:00:00
+[2026-12-02T20:30:07] curate     OK         curated_rows=51811 taxi_type=green batch_id=2024-07
+[2026-12-02T20:30:07] verify     PASS       checks={'raw_equals_trusted_plus_quarantine': True, 'stats_match_files': True, 'curated_equals_trusted': True, 'schema_matches_contract': True, 'required_fields_no_nulls': True, 'all_pickups_in_batch_month': True, 'no_dropoff_before_pickup': True, 'single_batch_id': True} raw_rows=51837 trusted_rows=51811 quarantined_rows=26 curated_rows=51811 taxi_type=green batch_id=2024-07
+
+SUMMARY 20261202T203006-1c42
+  green 2024-07 SUCCESS
+report: 24/24 batches -> outputs/answer.md (winner=fhvhv)
