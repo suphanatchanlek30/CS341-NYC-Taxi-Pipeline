@@ -12,6 +12,4 @@ report:           ## rebuild answer/DQ report from verified batches only
 	$(PY) -m pipeline.cli report
 test:
 	.venv/bin/pytest -q
-diagram:
-	$(PY) docs/make_diagram.py
-.PHONY: setup run rerun force report test diagram
+.PHONY: setup run rerun force report test

@@ -1,0 +1,19 @@
+{
+  "taxi_type": "yellow",
+  "batch_id": "2024-01",
+  "raw_rows": 2964624,
+  "trusted_rows": 2964550,
+  "quarantined_rows": 74,
+  "curated_rows": 2964550,
+  "checks": {
+    "raw_equals_trusted_plus_quarantine": true,
+    "stats_match_files": true,
+    "curated_equals_trusted": true,
+    "schema_matches_contract": true,
+    "required_fields_no_nulls": true,
+    "all_pickups_in_batch_month": true,
+    "no_dropoff_before_pickup": true,
+    "single_batch_id": true
+  },
+  "finished_at": "2026-12-02T20:28:21"
+}
